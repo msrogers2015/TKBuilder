@@ -1,0 +1,27 @@
+{
+  "label" : {
+    "parent" : {
+      "type" : "string",
+      "options" : null,
+      "value" : "root"
+    },
+    "text" : {
+      "type" : "string",
+      "options" : null,
+      "value" : "Label"
+    },
+    "x" : {
+      "type" : "int",
+      "options" : null,
+      "value" : 0
+    },
+    "y" : {
+      "type" : "int",
+      "options" : null,
+      "value" : 0
+    }
+  }
+}
+
+
+
